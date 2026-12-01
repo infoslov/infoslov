@@ -1,4 +1,8 @@
+</p>
+<p align="center">
 ![](https://komarev.com/ghpvc/?username=infoslov&label=cuties&color=red)
+</p>
+<p align="center>
 
 </p>
 <p align="center">
