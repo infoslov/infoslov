@@ -3,4 +3,8 @@
 
 shuichi saihara fictkin and akechi goro kin
 
-watch da shuake summerboy animatic
+</p>
+<p align="center">
+watch da u got that <a href=https://youtu.be/sffHGvyq_qQ?si=cBQwCjGZXG6e2K9V
+</p>
+<p align="center">
