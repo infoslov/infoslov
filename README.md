@@ -2,11 +2,8 @@
 ![](https://komarev.com/ghpvc/?username=infoslov&label=cuties&color=orange)
 
 
-</p>
-<p align=“center”>
+
 watch the [akechi dancing to u got that](https://www.youtube.com/watch?v=sffHGvyq_qQ&list=RDsffHGvyq_qQ&start_radio=1) video
-</p>
-<p align=“center”>
 
 <p align="center">
   <a href="https://github.com/kittinan/spotify-github-profile">
