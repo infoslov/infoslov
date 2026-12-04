@@ -1,5 +1,5 @@
 
-![](https://komarev.com/ghpvc/?username=infoslov&label=cuties&color=red)
+![](https://komarev.com/ghpvc/?username=infoslov&label=cuties&color=green)
 
 
 
