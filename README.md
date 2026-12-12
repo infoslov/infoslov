@@ -8,7 +8,7 @@
 [新book](https://infoslov.atabook.org/)
 
   
-[color my tree](https://colormytree.me/2026/01KBFHXS11H2ZVAAZ1A6HXVK61)
+[my tree](https://colormytree.me/2026/01KBFHXS11H2ZVAAZ1A6HXVK61)
 
 
 [strawpage](https://infoslov.straw.page/)
