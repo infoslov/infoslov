@@ -1,7 +1,8 @@
 ![](https://komarev.com/ghpvc/?username=infoslov&label=cuties&color=grey)
 
 
-<div align=“center”
+</p>
+<p align=“center”
 
 [akechi dancing to u got that](https://www.youtube.com/watch?v=sffHGvyq_qQ&list=RDsffHGvyq_qQ&start_radio=1)<br>
 
@@ -14,4 +15,5 @@
 
 [strawpage](https://infoslov.straw.page/)
 
-</div>
+<p align=“center>
+</p>
