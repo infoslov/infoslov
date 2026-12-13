@@ -12,6 +12,6 @@
 [my tree](https://colormytree.me/2026/01KBFHXS11H2ZVAAZ1A6HXVK61)<br>
 
 
-[strawpage](https://infoslov.straw.page/)<br>
+[strawpage](https://infoslov.straw.page/)
 
 </div>
