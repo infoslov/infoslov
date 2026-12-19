@@ -1,6 +1,6 @@
 
 
-<img width="190" height="192" alt="PNG image" src="https://github.com/user-attachments/assets/e5cbd919-e4fc-4ecc-8d52-4ecbd5a6393c" />
+<img width="180" height="175" alt="PNG image" src="https://github.com/user-attachments/assets/e5cbd919-e4fc-4ecc-8d52-4ecbd5a6393c" />
 
 
 ![](https://komarev.com/ghpvc/?username=infoslov&label=pancakes&color=grey)
