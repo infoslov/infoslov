@@ -1,4 +1,4 @@
-<img width="90" height="100" alt="PNG image" src="https://github.com/user-attachments/assets/e5cbd919-e4fc-4ecc-8d52-4ecbd5a6393c" />
+<img width="160" height="100" alt="PNG image" src="https://github.com/user-attachments/assets/e5cbd919-e4fc-4ecc-8d52-4ecbd5a6393c" />
 
 
 ![](https://komarev.com/ghpvc/?username=infoslov&label=pancakes&color=grey)
