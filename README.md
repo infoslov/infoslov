@@ -1,5 +1,5 @@
 
-![](https://komarev.com/ghpvc/?username=infoslov&label=pancakes&color=grey)
+![](https://komarev.com/ghpvc/?username=infoslov&label=pups&color=grey)
 
 [akechi dancing to u got that](https://www.youtube.com/watch?v=sffHGvyq_qQ&list=RDsffHGvyq_qQ&start_radio=1)
 
