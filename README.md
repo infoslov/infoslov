@@ -17,3 +17,5 @@
 
 
 
+
+<a href="https://infoslov.straw.page">strawpage</a>
